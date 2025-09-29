@@ -1,0 +1,129 @@
+.button-triangle {
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%); 
+  }
+
+  .button-square{
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    
+    cursor: pointer;
+    background-color: #28a745; 
+  }
+  .button-pentagon {
+    margin: 5px;
+    padding: 10px 15px;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #ffc107;
+    clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+  }
+  .button-hexagon {
+    margin: 5px;
+    padding: 10px 15px;
+    /* background-color: #007bff; */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #dc3545;
+    clip-path: polygon(
+      25% 0%, 
+      75% 0%, 
+      100% 50%, 
+      75% 100%, 
+      25% 100%, 
+      0% 50%
+    );
+  }
+
+  /* let shape of shapes */
+/* button-squ {
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    
+  }
+button-five {
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: yellow;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%); 
+  } 
+button-six {
+    margin: 5px;
+    padding: 10px 15px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    clip-path: polygon(50% 0%, 0% 100%, 100% 100%); 
+  } */
+  .button-triangle:hover {
+    background-color: #316092;
+  }  
+  .button-square:hover {
+    background-color: rgb(74, 150, 74);
+  }  
+  .button-pentagon:hover {
+    background-color: rgb(173, 173, 47);
+  }  
+  .button-hexagon:hover {
+    background-color: rgb(144, 59, 59);
+  }  
+  .triangle {
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 100px solid #007bff;
+    margin: 10px;
+  }
+  .square {
+    width: 100px;
+    height: 100px;
+    background-color: #28a745;
+    margin: 10px;
+  }
+  .pentagon {
+    width: 100px;
+    aspect-ratio: 1;
+    background: #ffc107;
+    clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+    margin: 10px;
+  }
+  .hexagon {
+    width: 100px;
+    aspect-ratio: 1.1547;
+    background: #dc3545;
+    clip-path: polygon(
+      25% 0%, 
+      75% 0%, 
+      100% 50%, 
+      75% 100%, 
+      25% 100%, 
+      0% 50%
+    );
+    margin: 10px;
+  }
+    

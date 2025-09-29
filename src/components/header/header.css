@@ -1,0 +1,16 @@
+header {
+    display: flex;
+    position: absolute;
+    flex-direction: column;
+    background: red;
+    color: white;
+    padding: 2rem 1rem;
+    top: 0;
+    font-family: "MyCustomFont", sans-serif;
+    width: 100%;
+    align-items: center;
+  }
+  @font-face {
+  font-family: "MyCustomFont";
+  src: url(../../../../../../../APPDATA/LOCAL/MICROSOFT/WINDOWS/FONTS/Tsushima.otf)
+}

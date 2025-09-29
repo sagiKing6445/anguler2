@@ -1,0 +1,43 @@
+/* .triangle {
+    width: 0;
+    height: 0;
+    border-left: 50px solid transparent;
+    border-right: 50px solid transparent;
+    border-bottom: 100px solid #007bff;
+    margin: 10px;
+  }
+  .square {
+    width: 100px;
+    height: 100px;
+    background-color: #28a745;
+    margin: 10px;
+  }
+  .pentagon {
+    width: 100px;
+    aspect-ratio: 1;
+    background: #ffc107;
+    clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
+    margin: 10px;
+  }
+  .hexagon {
+    width: 100px;
+    aspect-ratio: 1.1547;
+    background: #dc3545;
+    clip-path: polygon(
+      25% 0%, 
+      75% 0%, 
+      100% 50%, 
+      75% 100%, 
+      25% 100%, 
+      0% 50%
+    );
+    margin: 10px;
+  }
+   */
+   /* app-footer{
+    
+   }*/
+  /* main{
+      background: red ;
+  }    */
+  

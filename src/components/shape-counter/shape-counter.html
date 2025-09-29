@@ -1,0 +1,27 @@
+<h2>🧮 Shape Side Counter</h2>
+
+<div>
+  <label>Select a shape:</label>
+  <button 
+    *ngFor="let shape of shapes"
+    [ngClass]="shape.cssClass"
+    (click)="selectShape(shape)">
+    
+  </button>
+</div>
+
+<hr>
+
+<div *ngIf="selectedShape">
+  <p><strong>Last Added:</strong> {{ selectedShape.name }} ({{ selectedShape.sides }} sides)</p>
+</div> 
+  
+
+
+<p><strong>Total Sides:</strong> {{ totalSides }}</p>
+
+<h3>🧩 Shapes Added:</h3>
+<ul>
+  <li *ngFor="let shape of addedShapes">{{ shape.name }} ({{ shape.sides }} sides)</li>
+</ul>
+
